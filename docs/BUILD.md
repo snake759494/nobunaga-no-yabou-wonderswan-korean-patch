@@ -9,7 +9,7 @@
 
 ## 순서
 1. 저장소 맨 위 폴더에서 `python tools/build.py` → `Nobunaga no Yabou for WonderSwan (Korean).ws`를 만듭니다. MD5가 README의 결과 ROM과 같아야 합니다.
-2. 차분 파일: `xdelta3 -e -0 -S none -f -s "Nobunaga no Yabou for WonderSwan (Japan).ws" "Nobunaga no Yabou for WonderSwan (Korean).ws" Nobunaga_WS_KO_v1.0.xdelta`
+2. 차분 파일: `xdelta3 -e -0 -S none -f -s "Nobunaga no Yabou for WonderSwan (Japan).ws" "Nobunaga no Yabou for WonderSwan (Korean).ws" Nobunaga_WS_KO_v1.1.xdelta`
 
 ## 파일
 - `ko/ui.txt` — 문장과 메뉴(`주소|한국어`), `ko/names.txt` — 무장 이름, `ko/items.txt` — 가보 이름

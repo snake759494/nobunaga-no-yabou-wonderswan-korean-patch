@@ -14,8 +14,8 @@
 ## 적용 방법
 1. 아래 해시와 일치하는 **원본 `Nobunaga no Yabou for WonderSwan (Japan).ws`**를 준비합니다. 1MB 파일이고, 파일명이 달라도 내용이 같으면 됩니다.
    - PowerShell: `Get-FileHash -Algorithm MD5 -LiteralPath '.\Nobunaga no Yabou for WonderSwan (Japan).ws'`
-2. xdeltaUI 같은 도구로 원본에 `Nobunaga_WS_KO_v1.0.xdelta`를 적용합니다. (Patch = xdelta, Source File = 원본 ROM, Output File = 새 파일명)
-   - 명령줄: `xdelta3 -d -s "Nobunaga no Yabou for WonderSwan (Japan).ws" Nobunaga_WS_KO_v1.0.xdelta "Nobunaga no Yabou for WonderSwan (Korean).ws"`
+2. xdeltaUI 같은 도구로 원본에 `Nobunaga_WS_KO_v1.1.xdelta`를 적용합니다. (Patch = xdelta, Source File = 원본 ROM, Output File = 새 파일명)
+   - 명령줄: `xdelta3 -d -s "Nobunaga no Yabou for WonderSwan (Japan).ws" Nobunaga_WS_KO_v1.1.xdelta "Nobunaga no Yabou for WonderSwan (Korean).ws"`
 3. 만들어진 ROM을 원더스완 에뮬레이터에서 실행합니다.
 
 | 항목 | 값 |
@@ -25,11 +25,11 @@
 | 원본 ROM MD5 | `d8bb5304f1a68a07e0aca535555171d5` |
 | 원본 ROM SHA-1 | `785ebb7528f5268e1a1fc10dffbe95ccf6d39560` |
 | 원본 ROM SHA-256 | `097db90ac6d714144c4763a87cba0f0679a248260f3dce9a2e9908dd3169ea30` |
-| xdelta 크기 | 33,471 바이트 |
-| xdelta SHA-256 | `dac18939f2e3bcfe25e78d43796824238426e9dc02e76b1a62781aff0d1ddf12` |
+| xdelta 크기 | 33,489 바이트 |
+| xdelta SHA-256 | `3d443c631ea09a26e6cf53554c3f795e1058aef8c124a0b79216a5b3ae4a729d` |
 | 결과 ROM 크기 | 1,048,576 바이트 |
-| 결과 ROM MD5 | `a78b3d479ffe8d2369b0c767e98b4b2e` |
-| 결과 ROM SHA-256 | `c9630987c53fafb4c86c1d7c5799aebf43af601020fe9bb809d6079f89b80735` |
+| 결과 ROM MD5 | `c760adab63db9a5951d14cd428f71f1e` |
+| 결과 ROM SHA-256 | `e55cf51c7635cbd9f731529b7bf24e55a346a11e39d1e963df9042eb158fe4c8` |
 
 ## 주의
 - 원본에서 만든 **상태저장(세이브 스테이트)과 배터리 세이브**는 쓰지 말고 한글판에서 새로 시작하세요. 원본 세이브를 이어서 쓰는 것은 확인하지 않았습니다.
@@ -53,8 +53,8 @@
 ## 검증 범위
 BizHawk의 원더스완 코어를 화면 없이 구동해 확인했습니다.
 - 두 시나리오에서 자동 플레이를 여러 조건으로 돌렸고, 최종판에서 멈춤과 글자 깨짐은 없었습니다.
-- 정복, 포로 처우, 다이묘 멸망, 통일 엔딩, 보물고 등록과 반출까지 이어지는 흐름을 확인했습니다. **이때 적을 약하게 하고 마지막 한 세력만 남기는 치트를 썼습니다.**
-- 통신용 안내처럼 진행 중에 보지 못한 문장은 도구로 바로 불러와 화면에 띄워 봤습니다. 배신·모반 보고 등 이름이나 숫자가 들어가는 문장 20여 개는 실제 장면을 보지 못하고 길이와 글자만 검사했습니다.
+- 정복, 포로 처우, 다이묘 멸망, 두 시나리오의 통일 엔딩, 보물고 등록과 반출까지 이어지는 흐름을 확인했습니다. **이때 적을 약하게 하고 마지막 한 세력만 남기는 치트를 썼습니다.**
+- 통신용 안내처럼 진행 중에 보지 못한 문장은 도구로 바로 불러와 화면에 띄워 봤습니다. 배반·모반 보고 등 이름이나 숫자가 들어가는 문장 10여 개는 실제 상황이 나오지 않아, 대부분 비슷한 장면에 그 문장을 넣어 화면에서 확인했고 일부는 길이와 줄 수만 검사했습니다.
 - 저장하고 껐다 켠 뒤 불러와 이어지는 것을 확인했습니다.
 
 정상 난이도로 영지를 하나씩 차지해 통일까지 플레이한 것은 아니며, **실기 동작은 확인하지 않았습니다.** 문제를 발견하면 Issues에 알려 주세요. 스크린샷을 함께 올려 주시면 빨리 고칠 수 있습니다.

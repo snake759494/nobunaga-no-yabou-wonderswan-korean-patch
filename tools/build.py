@@ -163,6 +163,9 @@ for l in open('tools/ko/items.txt',encoding='utf8'):
     i,n16,n8=l.rstrip('\n').split('|');r=0xb20bc+int(i)*33
     put(r,12,big(n16)); put(r+13,15,enc(n8))
 # ---------- 엔진 ----------
+# 제의 장면 「오다 당주」: 이 장면만 앞을 띄운 문자열을 따로 씀
+assert rom[0x86791:0x86797]==bytes.fromhex('bb9f0db82dae')
+_o=alloc(enc(' 당주')); rom[0x86791:0x86797]=bytes((0xbb,_o&255,_o>>8,0xb8,STR&255,STR>>8))
 # 원본 버그: 5바이트 버퍼(bp-5)에 크기 0x40을 넘김 → 실제 크기로 고침(혼인·동맹 제의 장면)
 for p in (0x8679d,0x867b7): assert rom[p:p+3]==b'\xb8\x40\x00'; rom[p+1]=5
 jt=b''.join(code8(a)if a else b'\0\0' for a in ('는','은','은','가','이','이','를','을','을','와','과','과','','으','','','이','이'))
