@@ -1,0 +1,19 @@
+# 게임 원본·산출물 (배포하지 않음)
+*.ws
+*.wsc
+*.sav
+*.xdelta
+work/
+# 글꼴·외부 실행 파일
+*.ttf
+*.ttc
+*.otf
+*.bdf
+*.exe
+*.dll
+*.zip
+tools/font/
+tools/bizhawk/
+# 파이썬
+__pycache__/
+*.pyc
