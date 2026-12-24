@@ -1,8 +1,8 @@
 {
- "version": "v1.1",
+ "version": "v1.2",
  "date": "2026-12-24",
  "game": "Nobunaga no Yabou for WonderSwan (Japan) / WonderSwan",
- "asset": "Nobunaga_WS_KO_v1.1.xdelta",
+ "asset": "Nobunaga_WS_KO_v1.2.xdelta",
  "asset_size": 33489,
  "asset_sha256": "3d443c631ea09a26e6cf53554c3f795e1058aef8c124a0b79216a5b3ae4a729d",
  "xdelta_options": "xdelta3 -e -0 (no compression)",

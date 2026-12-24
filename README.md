@@ -14,8 +14,8 @@
 ## 적용 방법
 1. 아래 해시와 일치하는 **원본 `Nobunaga no Yabou for WonderSwan (Japan).ws`**를 준비합니다. 1MB 파일이고, 파일명이 달라도 내용이 같으면 됩니다.
    - PowerShell: `Get-FileHash -Algorithm MD5 -LiteralPath '.\Nobunaga no Yabou for WonderSwan (Japan).ws'`
-2. xdeltaUI 같은 도구로 원본에 `Nobunaga_WS_KO_v1.1.xdelta`를 적용합니다. (Patch = xdelta, Source File = 원본 ROM, Output File = 새 파일명)
-   - 명령줄: `xdelta3 -d -s "Nobunaga no Yabou for WonderSwan (Japan).ws" Nobunaga_WS_KO_v1.1.xdelta "Nobunaga no Yabou for WonderSwan (Korean).ws"`
+2. xdeltaUI 같은 도구로 원본에 `Nobunaga_WS_KO_v1.2.xdelta`를 적용합니다. (Patch = xdelta, Source File = 원본 ROM, Output File = 새 파일명)
+   - 명령줄: `xdelta3 -d -s "Nobunaga no Yabou for WonderSwan (Japan).ws" Nobunaga_WS_KO_v1.2.xdelta "Nobunaga no Yabou for WonderSwan (Korean).ws"`
 3. 만들어진 ROM을 원더스완 에뮬레이터에서 실행합니다.
 
 | 항목 | 값 |
@@ -33,7 +33,7 @@
 
 ## 주의
 - 원본에서 만든 **상태저장(세이브 스테이트)과 배터리 세이브**는 쓰지 말고 한글판에서 새로 시작하세요. 원본 세이브를 이어서 쓰는 것은 확인하지 않았습니다.
-- 실기·플래시 카트리지와 2인 통신 플레이는 동작을 확인하지 않았습니다.
+- 실기와 플래시 카트리지, 실제 통신 케이블에서는 동작을 확인하지 않았습니다.
 - 문장을 조합할 때 카트리지 SRAM 가운데 원본이 쓰지 않는 뒤쪽 영역(16KB 이후)을 씁니다. 32KB SRAM을 지원하는 환경이 필요합니다.
 - xdelta는 압축하지 않은 형식(`-0`)입니다(약 33KB).
 
@@ -54,7 +54,8 @@
 BizHawk의 원더스완 코어를 화면 없이 구동해 확인했습니다.
 - 두 시나리오에서 자동 플레이를 여러 조건으로 돌렸고, 최종판에서 멈춤과 글자 깨짐은 없었습니다.
 - 정복, 포로 처우, 다이묘 멸망, 두 시나리오의 통일 엔딩, 보물고 등록과 반출까지 이어지는 흐름을 확인했습니다. **이때 적을 약하게 하고 마지막 한 세력만 남기는 치트를 썼습니다.**
-- 통신용 안내처럼 진행 중에 보지 못한 문장은 도구로 바로 불러와 화면에 띄워 봤습니다. 배반·모반·밀담처럼 드물게 나오는 문장은 시험용 롬에서 발생 판정을 바꿔 장면을 일으켜 확인했습니다. 2인 통신에서만 나오는 문장은 실제 통신 없이 화면에 띄워 모양만 확인했습니다.
+- 진행 중에 보지 못한 일부 문장은 도구로 바로 불러와 화면에 띄워 봤습니다. 배반·모반·밀담처럼 드물게 나오는 문장은 시험용 롬에서 발생 판정을 바꿔 장면을 일으켜 확인했습니다.
+- 2인 통신은 에뮬레이터 두 대를 가상 케이블로 이어 확인했습니다. 통신 입출력만 바꾼 시험용 롬으로 2인 대전, 진행 중 참가와 거절, 전쟁대전, 가보 교환, 한쪽이 멸망한 뒤 이어지는 진행을 봤고 멈춤과 글자 깨짐은 없었습니다. **실제 통신 케이블로 확인한 것은 아닙니다.**
 - 저장하고 껐다 켠 뒤 불러와 이어지는 것을 확인했습니다.
 
 정상 난이도로 영지를 하나씩 차지해 통일까지 플레이한 것은 아니며, **실기 동작은 확인하지 않았습니다.** 문제를 발견하면 Issues에 알려 주세요. 스크린샷을 함께 올려 주시면 빨리 고칠 수 있습니다.
@@ -69,6 +70,7 @@ BizHawk의 원더스완 코어를 화면 없이 구동해 확인했습니다.
 | ![전투](docs/images/10_battle.png)<br>전투 | ![포로 처우 결정](docs/images/11_captive.png)<br>포로 처우 결정 |
 | ![보물고](docs/images/12_vault.png)<br>보물고 | ![통일 기록](docs/images/13_unify.png)<br>통일 기록 |
 | ![통일 엔딩](docs/images/14_ending.png)<br>통일 엔딩 | ![엔딩 마지막 화면](docs/images/15_end.png)<br>엔딩 마지막 화면 |
+| ![가보 교환](docs/images/16_trade.png)<br>가보 교환 (2인 통신) | ![대전 상대 난입](docs/images/17_join.png)<br>대전 상대 난입 (2인 통신) |
 
 풍작·태풍·전투·포로 화면과 통일 엔딩은 확인용 치트로 진행한 것입니다.
 
